@@ -1,5 +1,10 @@
-img{
-  width: 50%;
+.images {
+  display: flex;
+  gap: 10px;
+}
+
+.images img {
+  width: 32%;
   height: auto;
-  align-items: center
+  object-fit: cover;
 }
